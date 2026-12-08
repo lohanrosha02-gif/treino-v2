@@ -6,13 +6,13 @@
   var choice = null;
   try { choice = window.localStorage.getItem(KEY); } catch (error) { /* Navegação privada/bloqueio de armazenamento. */ }
   if (choice !== 'light' && choice !== 'dark') choice = null;
-  var theme = choice || (media && media.matches ? 'dark' : 'light');
+  var theme = choice || 'dark';
 
   function applyTheme() {
     document.documentElement.setAttribute('data-theme', theme);
     document.documentElement.style.colorScheme = theme;
     var bar = document.querySelector('meta[name="theme-color"]');
-    if (bar) bar.setAttribute('content', theme === 'dark' ? '#000000' : '#f6f7f3');
+    if (bar) bar.setAttribute('content', theme === 'dark' ? '#09090b' : '#f6f7f3');
     var button = document.getElementById('themeToggle');
     if (!button) return;
     var label = theme === 'dark' ? 'Ativar tema claro' : 'Ativar tema escuro';
@@ -36,11 +36,11 @@
     });
   });
 
-  // Segue o sistema enquanto o usuário não escolhe um tema manualmente.
+  // Mantém o padrão escuro institucional enquanto não houver escolha manual.
   if (media) {
     var onSystemChange = function (event) {
       if (choice !== null) return;
-      theme = event.matches ? 'dark' : 'light';
+      theme = 'dark';
       applyTheme();
     };
     if (media.addEventListener) media.addEventListener('change', onSystemChange);
