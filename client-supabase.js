@@ -205,7 +205,7 @@
       evaluationLead:'Consulte as medidas registradas pela professora e os cálculos automáticos.',
       trainingTitle:'Meus treinos',
       trainingLead:'Abra um exercício para ver a demonstração em loop e registrar suas séries.',
-      footer:'Meu Treino · Seu plano de 8 semanas',
+      footer:'LobiFit · Seu plano de 8 semanas',
       measurements:{date:measure?.measurement_date||'',values:measure?.values_cm||{}},
       announcement:{enabled:announcement?.enabled===true,title:announcement?.title||'',message:announcement?.message||''}
     }});
