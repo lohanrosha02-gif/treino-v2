@@ -13,13 +13,6 @@
   <link rel="stylesheet" href="./site-announcement.css?v=3.0">
   <link rel="stylesheet" href="./client-supabase.css?v=portal-medidas-sem-busto-cintura-3.7">
   <link rel="stylesheet" href="./theme.css?v=20261103-pele-cinza-3.8">
-<style id="flloro-group-identity">
-.flloro-signature{display:inline-flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:.3em;font-family:inherit;font-size:12px;font-weight:400;letter-spacing:.025em;line-height:1.5;color:inherit;opacity:.78;text-transform:none}
-.flloro-signature strong{font-family:inherit;font-size:inherit;font-weight:650;letter-spacing:0;text-transform:none;color:inherit}
-.flloro-endorsement{display:block;text-align:center;padding:12px 8px;margin-top:12px;border-top:1px solid currentColor;border-color:rgba(128,128,128,.2)}
-.flloro-signature.flloro-compact{display:flex;justify-content:flex-start;font-size:11px;margin-top:4px;letter-spacing:0}
-@media(max-width:480px){.flloro-signature{font-size:11px}.flloro-endorsement{margin-top:8px;padding:10px 4px}}
-</style>
 <style id="flloro-palette-2026">
 /* Flloro Group — identidade visual 2026-12 */
 :root{--flloro-bg:#09090b;--flloro-panel:#141416;--flloro-raised:#1e1b25;--flloro-line:#302a3b;--flloro-accent:#a855f7;--flloro-accent-light:#c084fc;--flloro-text:#f5f3fa;--flloro-muted:#aaa5b5}
@@ -27,6 +20,16 @@
 .flloro-signature strong,.brand-signature strong{color:#c084fc!important}
 :focus-visible{outline-color:#a855f7}
 html[data-theme=dark]{--bg:#09090b;--surface:#141416;--ink:#f5f3fa;--muted:#aaa5b5;--accent:#a855f7;--accent-deep:#c084fc;--accent-soft:#2b1d3c;--line:#302a3b;--warm:#21172f}html[data-theme=dark],html[data-theme=dark] body{background:#09090b!important;color:#f5f3fa!important}html[data-theme=dark] :is(.topbar,.nav-panel,.panel,.week-panel,.side-progress,.side-plan,.theme-toggle,.backup-options){background:#141416!important;border-color:#302a3b!important}html[data-theme=dark] :is(.nav-item.active,.theme-toggle:hover,.train-log>summary,.exercise-note,.series-tracker,.video-pending){background:#21172f!important;border-color:#40354e!important;color:#e9d5ff!important}.brand-title span{color:#a855f7!important}
+</style>
+<style id="flloro-footer-identity">
+.flloro-footer{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin:12px auto 0;padding:20px 16px max(24px,env(safe-area-inset-bottom));width:100%;box-sizing:border-box;text-align:center;background:transparent;border:0;line-height:1.25;text-transform:none}
+.flloro-footer-mark{display:block;width:28px;height:3px;border-radius:2px;background:#c000ff}
+.flloro-footer-word{display:block;color:#686875;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:17.6px;font-weight:400;letter-spacing:-.025em;line-height:1.25;text-transform:none}
+.flloro-footer-word strong{color:#29292f;font-family:inherit;font-size:inherit;font-weight:600;letter-spacing:inherit;text-transform:none}
+html[data-theme="light"] .flloro-footer-word,body[data-theme="light"] .flloro-footer-word{color:#686875}
+html[data-theme="light"] .flloro-footer-word strong,body[data-theme="light"] .flloro-footer-word strong{color:#29292f}
+html[data-theme="dark"] .flloro-footer-word,body[data-theme="dark"] .flloro-footer-word{color:#a1a1aa}
+html[data-theme="dark"] .flloro-footer-word strong,body[data-theme="dark"] .flloro-footer-word strong{color:#ededf0}
 </style>
 </head>
 <body>
@@ -52,7 +55,7 @@ html[data-theme=dark]{--bg:#09090b;--surface:#141416;--ink:#f5f3fa;--muted:#aaa5
       <div class="brand-icon" aria-hidden="true">
         <svg viewBox="0 0 32 32" fill="none"><path d="M5 20.5 11.8 11l5.2 6.2 9-10" stroke="#E2F1D3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21.5 7.2H26v4.5" stroke="#E2F1D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
-      <div class="brand-copy"><div class="brand-name-line"><div class="brand-title">LobiFit<span style="color:#528b67">.</span></div><span class="brand-client-name" id="headerClientName" hidden></span></div><div class="brand-sub">TREINOS E AVALIAÇÃO</div><span class="flloro-signature flloro-compact">Uma marca <strong>Flloro Group</strong></span></div>
+      <div class="brand-copy"><div class="brand-name-line"><div class="brand-title">LobiFit<span style="color:#528b67">.</span></div><span class="brand-client-name" id="headerClientName" hidden></span></div><div class="brand-sub">TREINOS E AVALIAÇÃO</div></div>
     </div>
     <div class="header-tools"><span class="top-pill"><span class="dot"></span> Plano de 8 semanas</span>
       <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ativar tema escuro" aria-pressed="false" title="Ativar tema escuro">
@@ -204,6 +207,7 @@ html[data-theme=dark]{--bg:#09090b;--surface:#141416;--ink:#f5f3fa;--muted:#aaa5
     </main>
   </div>
 </div>
+<div class="flloro-footer" aria-label="Flloro Group"><span class="flloro-footer-mark" aria-hidden="true"></span><span class="flloro-footer-word"><strong>Flloro</strong> <span>Group</span></span></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
